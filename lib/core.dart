@@ -11,8 +11,7 @@ import 'package:path_provider/path_provider.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 class ApiConfig {
-  static const String baseUrl = 'http://16.171.194.188
-  :5000';
+  static const String baseUrl = 'http://16.171.194.188:5000';
   static const String apiKey = '9fded672447abe47324249048e9b3ee8a3472a6564e613dbfc50ff159655667a';
 }
 
